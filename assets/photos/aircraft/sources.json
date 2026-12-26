@@ -1,0 +1,210 @@
+{
+  "A319.jpg": {
+    "code": "A319",
+    "file": "Austrian_Airlines,_OE-LDB,_Airbus_A319-112_(44341899432).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Austrian_Airlines,_OE-LDB,_Airbus_A319-112_(44341899432).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Anna Zvereva from Tallinn, Estonia",
+    "orig": "1200x800"
+  },
+  "A320.jpg": {
+    "code": "A320",
+    "file": "Airbus_A320-214,_Airbus_Industrie_JP7617615.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Airbus_A320-214,_Airbus_Industrie_JP7617615.jpg",
+    "license": "CC BY-SA 3.0",
+    "artist": "Pedro Aragão",
+    "orig": "1200x800"
+  },
+  "A320neo.jpg": {
+    "code": "A320neo",
+    "file": "IndiGo_Airbus_A320neo_F-WWDG_(to_VT-ITI)_(28915135713).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:IndiGo_Airbus_A320neo_F-WWDG_(to_VT-ITI)_(28915135713).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "BriYYZ from Toronto, Canada",
+    "orig": "5215x3476"
+  },
+  "A321.jpg": {
+    "code": "A321",
+    "file": "Lufthansa.a321-100.d-aire.arp.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lufthansa.a321-100.d-aire.arp.jpg",
+    "license": "Public domain",
+    "artist": "Arpingstone",
+    "orig": "1800x1212"
+  },
+  "A321neo.jpg": {
+    "code": "A321neo",
+    "file": "Airbus_Industrie_A321neo_D-AVXA_(29428329122).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Airbus_Industrie_A321neo_D-AVXA_(29428329122).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "BriYYZ from Toronto, Canada",
+    "orig": "4178x2781"
+  },
+  "A330-200.jpg": {
+    "code": "A330-200",
+    "file": "Turkish_Airlines_Airbus_A330-200,_SIN.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Turkish_Airlines_Airbus_A330-200,_SIN.jpg",
+    "license": "CC BY 2.5",
+    "artist": "Terence Ong",
+    "orig": "1960x1310"
+  },
+  "A330-300.jpg": {
+    "code": "A330-300",
+    "file": "Airbus_A330-202_‘EI-EAV’_Aer_Lingus_(25137141254).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Airbus_A330-202_‘EI-EAV’_Aer_Lingus_(25137141254).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Alan Wilson from Stilton, Peterborough, Cambs, UK",
+    "orig": "5012x3341"
+  },
+  "A330-900.jpg": {
+    "code": "A330-900",
+    "file": "Airbus_A330neo_first_take-off_(cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Airbus_A330neo_first_take-off_(cropped).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Alex Cheban",
+    "orig": "4059x2703"
+  },
+  "A350-1000.jpg": {
+    "code": "A350-1000",
+    "file": "Airbus_A350-1041_(c-n_59,_F-WMIL)_2026-06-10_Andre_Gerwing_Collection_ID_029528.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Airbus_A350-1041_(c-n_59,_F-WMIL)_2026-06-10_Andre_Gerwing_Collection_ID_029528.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "André Gerwing",
+    "orig": "3428x2285"
+  },
+  "A350-900.jpg": {
+    "code": "A350-900",
+    "file": "Airbus_A350-941_F-WWCF_MSN002_ILA_Berlin_2016_20.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Airbus_A350-941_F-WWCF_MSN002_ILA_Berlin_2016_20.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Julian Herzog (Website)",
+    "orig": "2560x1440"
+  },
+  "A380-800.jpg": {
+    "code": "A380-800",
+    "file": "A6-EDY_A380_Emirates_31_jan_2013_jfk_(8442269364)_(cropped).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A6-EDY_A380_Emirates_31_jan_2013_jfk_(8442269364)_(cropped).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Maarten Visser from Capelle aan den IJssel, Nederland",
+    "orig": "1632x1088"
+  },
+  "ARJ21.jpg": {
+    "code": "ARJ21",
+    "file": "China_ARJ-21.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:China_ARJ-21.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Peng Chen",
+    "orig": "1400x933"
+  },
+  "ATR72.jpg": {
+    "code": "ATR72",
+    "file": "ATR_ATR-72-202,_LOT_-_Polish_Airlines_-_Polskie_Linie_Lotnicze_(EuroLOT)_AN2020929.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ATR_ATR-72-202,_LOT_-_Polish_Airlines_-_Polskie_Linie_Lotnicze_(EuroLOT)_AN2020929.jpg",
+    "license": "GFDL 1.2",
+    "artist": "Konstantin von Wedelstaedt",
+    "orig": "1200x800"
+  },
+  "B737-800.jpg": {
+    "code": "B737-800",
+    "file": "American_Airlines,_Boeing_737-823(WL),_N969AN_-_LAX_(22300501588).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:American_Airlines,_Boeing_737-823(WL),_N969AN_-_LAX_(22300501588).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Eric Salard",
+    "orig": "3104x2076"
+  },
+  "B737MAX8.jpg": {
+    "code": "B737MAX8",
+    "file": "C-FSJJ_(43123199145).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:C-FSJJ_(43123199145).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Mark Harkin",
+    "orig": "1224x816"
+  },
+  "B737MAX9.jpg": {
+    "code": "B737MAX9",
+    "file": "United_Airlines_Boeing_737-9_MAX_AN5165061.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_737-9_MAX_AN5165061.jpg",
+    "license": "GFDL 1.2",
+    "artist": "Konstantin von Wedelstaedt",
+    "orig": "1024x680"
+  },
+  "B747-400.jpg": {
+    "code": "B747-400",
+    "file": "Ba_b747-400_g-bnle_arp.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Ba_b747-400_g-bnle_arp.jpg",
+    "license": "Public domain",
+    "artist": "Adrian Pingstone",
+    "orig": "2452x1608"
+  },
+  "B747-8.jpg": {
+    "code": "B747-8",
+    "file": "Lufthansa_Boeing_747-830_D-ABYL_\"Hessen\"_(29613598941).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lufthansa_Boeing_747-830_D-ABYL_\"Hessen\"_(29613598941).jpg",
+    "license": "CC BY 2.0",
+    "artist": "Kambui",
+    "orig": "1600x1066"
+  },
+  "B767-300.jpg": {
+    "code": "B767-300",
+    "file": "ANA_B767-300(JA8669)_(5285607820).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:ANA_B767-300(JA8669)_(5285607820).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Kentaro Iemoto from Tokyo, Japan",
+    "orig": "3706x2471"
+  },
+  "B777-200.jpg": {
+    "code": "B777-200",
+    "file": "JA007D_(aircraft)_Ukishima-cho_Park.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:JA007D_(aircraft)_Ukishima-cho_Park.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Japanbird",
+    "orig": "4018x3014"
+  },
+  "B777-300ER.jpg": {
+    "code": "B777-300ER",
+    "file": "Singapore_Airlines_Boeing_777-312ER_9V-SWK_MUC_2015_03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Singapore_Airlines_Boeing_777-312ER_9V-SWK_MUC_2015_03.jpg",
+    "license": "CC BY 4.0",
+    "artist": "Julian Herzog (Website)",
+    "orig": "5646x3176"
+  },
+  "B787-10.jpg": {
+    "code": "B787-10",
+    "file": "United_Airlines_Boeing_787-10_on_finals_at_Beijing_Capital_Airport.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_787-10_on_finals_at_Beijing_Capital_Airport.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Danny Yu",
+    "orig": "1200x800"
+  },
+  "B787-8.jpg": {
+    "code": "B787-8",
+    "file": "Japan_Airlines_B787-8_(JA825J)_@_NRT,_July_2012.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japan_Airlines_B787-8_(JA825J)_@_NRT,_July_2012.jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "ken H from Yokohama, Kanagawa-ken, Japan",
+    "orig": "1600x1067"
+  },
+  "B787-9.jpg": {
+    "code": "B787-9",
+    "file": "Japan Airlines, Boeing 787-9 JA861J NRT (19455285040).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Japan_Airlines,_Boeing_787-9_JA861J_NRT_(19455285040).jpg",
+    "license": "CC BY-SA 2.0",
+    "artist": "Masakatsu Ukon",
+    "orig": "4678x3120"
+  },
+  "C919.jpg": {
+    "code": "C919",
+    "file": "COMAC_B-001A_May_2017.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:COMAC_B-001A_May_2017.jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Weimeng at www.airliners.net",
+    "orig": "1152x761"
+  },
+  "E190.jpg": {
+    "code": "E190",
+    "file": "Cobham_Aviation_Embraer_190_VH-ULQ_Perth_2023_(01).jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cobham_Aviation_Embraer_190_VH-ULQ_Perth_2023_(01).jpg",
+    "license": "CC BY-SA 4.0",
+    "artist": "Bahnfrend",
+    "orig": "5231x2944"
+  }
+}
